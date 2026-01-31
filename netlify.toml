@@ -1,0 +1,9 @@
+[build]
+  # Single-file app: no build step; index.html has everything (React/Babel/Tailwind CDN)
+  publish = "."
+
+# SPA: serve index.html for all routes
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

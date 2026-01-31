@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build output (we deploy the single index.html; dist not needed)
+dist/
+
+# OS
+.DS_Store
+
+# IDE
+.cursor/
+.vscode/
+*.log
